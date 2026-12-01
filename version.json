@@ -1,7 +1,7 @@
 {
-  "version": "6.15",
-  "date": "2026-11-28",
-  "notes": "الإصدار الحالي لمرحلة التطوير",
-  "url": "https://github.com/ashnou/quickfix-pro-updates/releases/download/v6.15/QuickFixPro-Beta.exe",
-  "sha256": "aef676665068ce7f45a29477319f5b4d5f0b859faabc7fd58b707a7610439cc5"
+  "version": "6.17",
+  "date": "2026-12-01",
+  "notes": "رقم الهاتف مطلوب عند التسجيل، وقاعدة البيانات تُربط برقم التفعيل ولا تُفتح إلا به على جهاز آخر",
+  "url": "https://raw.githubusercontent.com/ashnou/quickfix-pro-updates/main/QuickFixPro-Beta-Setup-6.17.zip",
+  "sha256": "2c73a06309daa613869f4d588e7935b4716838bb5b8ffc6e55f863ec93793fc3"
 }
